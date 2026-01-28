@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Mobile Test Suite" parallel="false" thread-count="1">
+    <test name="Mobile Search Tests">
+        <classes>
+            <class name="com.wikipedia.tests.MobileSearchTests"/>
+        </classes>
+    </test>
+    <test name="Mobile Article Tests">
+        <classes>
+            <class name="com.wikipedia.tests.MobileArticleTests"/>
+        </classes>
+    </test>
+    <test name="Mobile Language Tests">
+        <classes>
+            <class name="com.wikipedia.tests.MobileLanguageTests"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Test Suite" parallel="false" thread-count="1">
+    <test name="Navigation Tests">
+        <classes>
+            <class name="com.woman.tests.NavigationTests"/>
+        </classes>
+    </test>
+    <test name="Search Tests">
+        <classes>
+            <class name="com.woman.tests.SearchTests"/>
+        </classes>
+    </test>
+    <test name="Content Tests">
+        <classes>
+            <class name="com.woman.tests.ContentTests"/>
+        </classes>
+    </test>
+    <test name="Form Tests">
+        <classes>
+            <class name="com.woman.tests.FormTests"/>
+        </classes>
+    </test>
+</suite>
